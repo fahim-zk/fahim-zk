@@ -1,26 +1,35 @@
-# Fahim Mohamed Abdullah
-### ZK Research Engineer, Technical Educator & Rust Programmer
+## Portfolio
 
-I am a Zero-Knowledge Cryptography Research Engineer and Technical Educator focused on the mathematics and implementation of proving systems. Transitioning from a background in Electro-Mechanical Engineering and smart contract security, I leverage rigorous mathematical and physical frameworks to solve blockchain's greatest challenges: Privacy and Scalability. 
+Hey! Fahim here!
 
-Through my open-source contributions and technical education initiatives, I bridge the gap between advanced cryptographic theory and practical, production-ready Rust code.
+I'm a Zero-Knowledge Cryptography Research Engineer, Rust Programmer, and Technical Educator.
+
+SNARKs, STARKs, zkVMs, or Smart Contracts: I break down complex cryptography into production Rust & Cairo code!
+
+Read my full math & Rust deep dives at **[zkprogramming.dev](https://zkprogramming.dev)** or watch my lectures on **[YouTube (@ZkProg)](https://youtube.com)**.
 
 ---
 
-### Core Areas of Focus
-* **ZK Cryptography:** Designing and analyzing SNARK and STARK proving systems, zkVM, and zkEVM architectures.
-* **Rust Engineering:** Developing robust, optimized cryptographic primitives and open-source tooling using libraries like Arkworks.
-* **Technical Education:** Breaking down complex algebraic structures and protocols into code-level execution for developers.
+### Core Focus & Stack
 
-### Technical Skill Set
-* **Languages:** Rust, Cairo, Solidity, Advanced Mathematics & Physics
-* **ZK Frameworks & DSLs:** SNARKs, STARKs, zkVMs, Noir, Cairo
-* **Blockchain & DeFi:** Smart Contract Security, AMM Mathematics, Real-World Asset (RWA) Tokenization
+| Domain | Focus Areas | Tools & Languages |
+| :--- | :--- | :--- |
+| **ZK Cryptography** | SNARKs, STARKs, R1CS/QAP, zkVM & zkEVM architectures | Rust, Arkworks, Noir, Cairo |
+| **Smart Contract Security** | Protocol architecture, AMM math, RWA tokenization, Auditing | Solidity, Cairo, Foundry |
+| **Technical Education** | Zero-to-hero cryptographic math & code-level implementations | [zkprogramming.dev](https://zkprogramming.dev), [YouTube](https://youtube.com) |
 
-### Featured Projects & Contributions
-* **ZK Programming YouTube Channel:** Founder and educator, delivering pure, code-level deep dives into cryptographic protocols without high-level hand-waving.
-* **STARK-Verified Voting System:** Developed and deployed a privacy-preserving decentralized voting mechanism live on the Sepolia testnet, featuring a complete frontend interface and secure Cairo/Noir primitives.
-* **Smart Contract Auditing:** Previously conducted comprehensive security audits on decentralized architectures within the Ethereum ecosystem.
+---
+
+### Featured Projects & Education
+
+| Project | Category | Tech Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **Zero Knowledge Programming** | Technical Course & Blog | Docusaurus, ZK Math, Rust | [zkprogramming.dev](https://zkprogramming.dev) |
+| **ZK Programming Channel** | Code-Level Video Lectures | Cryptography, Rust | [://youtube.com](https://youtube.com) |
+| **QAP from R1CS Implementation** | ZK Proving Systems | Rust, Arkworks | [Rust-implementation-of-QAP-from-R1CS](https://github.com) |
+| **STARK-Verified Voting System** | Privacy dApp (Sepolia) | Cairo, Noir, Frontend | Add repo link here |
+| **Smart Contract Security Audits** | Protocol Security | Solidity, Ethereum | Add repo/report link here |
+
 
 
 
