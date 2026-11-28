@@ -6,9 +6,9 @@ I'm a **ZK Cryptography Technical Educator, Research Mathematician, Rust Program
 
 **SNARKs, STARKs, zkVMs & zkEVMS**: I break Complex ZK cryptography; right from its **Mathematical foundation** to advanced **Rust implementations** using libraries like **Arkworks** and others.
 
-Read my full Math & Rust deep dives at **[zkprogramming.dev](https://zkprogramming.dev)** 
+**My website** hosts full Math & Rust deep dives @: **[zkprogramming.dev](https://zkprogramming.dev)** 
 
-Watch my Youtube on ZK:  **[YouTube (@ZkProg)](https://www.youtube.com/@ZkProg)**.
+**My Youtube** hosts about ZK @:  **[YouTube (@ZkProg)](https://www.youtube.com/@ZkProg)**.
 
 ---
 
