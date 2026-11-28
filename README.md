@@ -16,7 +16,7 @@ Watch my Youtube on ZK:  **[YouTube (@ZkProg)](https://www.youtube.com/@ZkProg)*
 
 | Domain | Focus Areas | Tools & Languages |
 | :--- | :--- | :--- |
-| **ZK Cryptography** | SNARKs, STARKs, zkVM & zkEVM architectures | Rust|
+| **ZK Cryptography** | The Math behind SNARKs, STARKs, zkVMs & zkEVMs architectures | Rust|
 | **ZK Technical Education** | Cryptographic math & code-level implementations | [zkprogramming.dev](https://zkprogramming.dev), [YouTube](https://www.youtube.com/@ZkProg) |
 
 ---
