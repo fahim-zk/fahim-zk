@@ -2,11 +2,13 @@
 
 Hey! Fahim here!
 
-I'm a Zero-Knowledge Cryptography Research Engineer, Rust Programmer, and Technical Educator.
+I'm a ZK Cryptography Technical Educator, Research Mathematician, Rust Programmer.
 
-SNARKs, STARKs, zkVMs, or Smart Contracts: I break down complex cryptography into production Rust & Cairo code!
+SNARKs, STARKs, zkVMs & zkEVMS: I break Complex ZK cryptography; right from its Mathematical foundation to advanced Rust implementations using libraries like Arkworks and others.
 
-Read my full math & Rust deep dives at **[zkprogramming.dev](https://zkprogramming.dev)** or watch my lectures on **[YouTube (@ZkProg)](https://youtube.com)**.
+Read my full math & Rust deep dives at **[zkprogramming.dev](https://zkprogramming.dev)** 
+
+Watch my Youtube on ZK:  **[YouTube (@ZkProg)](https://www.youtube.com/@ZkProg)**.
 
 ---
 
@@ -14,21 +16,10 @@ Read my full math & Rust deep dives at **[zkprogramming.dev](https://zkprogrammi
 
 | Domain | Focus Areas | Tools & Languages |
 | :--- | :--- | :--- |
-| **ZK Cryptography** | SNARKs, STARKs, R1CS/QAP, zkVM & zkEVM architectures | Rust, Arkworks, Noir, Cairo |
-| **Smart Contract Security** | Protocol architecture, AMM math, RWA tokenization, Auditing | Solidity, Cairo, Foundry |
-| **Technical Education** | Zero-to-hero cryptographic math & code-level implementations | [zkprogramming.dev](https://zkprogramming.dev), [YouTube](https://youtube.com) |
+| **ZK Cryptography** | SNARKs, STARKs, zkVM & zkEVM architectures | Rust|
+| **ZK Technical Education** | Cryptographic math & code-level implementations | [zkprogramming.dev](https://zkprogramming.dev), [YouTube](https://www.youtube.com/@ZkProg) |
 
 ---
-
-### Featured Projects & Education
-
-| Project | Category | Tech Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **Zero Knowledge Programming** | Technical Course & Blog | Docusaurus, ZK Math, Rust | [zkprogramming.dev](https://zkprogramming.dev) |
-| **ZK Programming Channel** | Code-Level Video Lectures | Cryptography, Rust | [://youtube.com](https://youtube.com) |
-| **QAP from R1CS Implementation** | ZK Proving Systems | Rust, Arkworks | [Rust-implementation-of-QAP-from-R1CS](https://github.com) |
-| **STARK-Verified Voting System** | Privacy dApp (Sepolia) | Cairo, Noir, Frontend | Add repo link here |
-| **Smart Contract Security Audits** | Protocol Security | Solidity, Ethereum | Add repo/report link here |
 
 
 
