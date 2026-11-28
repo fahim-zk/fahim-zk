@@ -1,12 +1,12 @@
 ## Portfolio
 
-Hey! Fahim here!
+Hey! Fahim here from Mars!
 
-I'm a ZK Cryptography Technical Educator, Research Mathematician, Rust Programmer.
+I'm a **ZK Cryptography Technical Educator, Research Mathematician, Rust Programmer**.
 
-SNARKs, STARKs, zkVMs & zkEVMS: I break Complex ZK cryptography; right from its Mathematical foundation to advanced Rust implementations using libraries like Arkworks and others.
+**SNARKs, STARKs, zkVMs & zkEVMS**: I break Complex ZK cryptography; right from its **Mathematical foundation** to advanced **Rust implementations** using libraries like **Arkworks** and others.
 
-Read my full math & Rust deep dives at **[zkprogramming.dev](https://zkprogramming.dev)** 
+Read my full Math & Rust deep dives at **[zkprogramming.dev](https://zkprogramming.dev)** 
 
 Watch my Youtube on ZK:  **[YouTube (@ZkProg)](https://www.youtube.com/@ZkProg)**.
 
